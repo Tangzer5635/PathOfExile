@@ -187,7 +187,6 @@ public class ModelImpl implements IModel {
         init.add("PERSONNAGE;18;Mlnor;Assassin;100;");
         init.add("PERSONNAGE;19;Shrps;Deadeye;100;");
         init.add("PERSONNAGE;20;Falling_Ritual;Slayer;100;");
-
         initialisation(init);
     }
 
